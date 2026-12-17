@@ -1,5 +1,53 @@
 # Changelog
 
+## 1.5.0
+
+The program is rewritten in Rust, every tab has a tidier look, and the clothing and vehicle editors got a lot of new tools.
+
+### Rewritten in Rust
+
+- Less memory. On our test computer the Sign tab now needs under 1 GB. It used to take about 1.5 GB, and around 5 GB after reading the hill for the first time. Most of it is given back after you leave the tab.
+- About 90 MB on disk instead of almost 400, and a smaller download.
+- The interface now runs on the WebView2 that comes with Windows. If your computer doesn't have it, the program opens Microsoft's download page for it.
+- The helper that writes game files starts only when it's needed and closes again after 20 seconds.
+
+### Look and layout
+
+- The same colours with a cleaner look: tools are sorted into groups, and it is easier to see what is selected.
+- Everything fits in a small window.
+- Search in My designs.
+
+### Clothing, bags and vests
+
+- Fabrics that look like the real thing: cotton, denim, leather, corduroy, fleece, knit, flannel, ripstop, canvas, satin, puffer and tactical nylon.
+- Wear: worn edges, stains, mud from below, washed-out colour, and shadow in the folds.
+- New patterns, among them argyle, tie-dye, zebra, galaxy, multi-terrain and snow camo.
+- A sewing brush that draws a stitched seam along the model.
+- A colour mixer, and a picker that takes a colour from anywhere on the screen.
+- Gradients with a middle colour, text with an outline and letter spacing, and picture controls for brightness, contrast and colour.
+- Put a layer on the whole piece, only the sleeves, everything but the sleeves, one half, or just the parts you click.
+- See the piece in a studio, a white room, sunshine, sunset or at night, on a body, on a dummy or on its own.
+- Save a large picture of the piece, also with a see-through background for a shop page.
+
+### Vehicles
+
+- Tools are in four groups: Look, Body, Lights and Add.
+- Emergency lights are simpler: pick colours and a flash, then a ready set, or draw a line on the car and pick what goes there.
+- A livery over the whole car now exports on every car, also on cars that share one texture between parts. You choose if it shows on the sides, the roof and bonnet, or the front and back.
+- The colour you pick is the colour the car spawns with. On cars without a carvariations.meta it used to get lost.
+- Exports are about three times faster.
+
+### Fixed
+
+- Big cars that stopped with "no room left" now export.
+- Your own fonts load again.
+- A mod downloaded through the program is deleted once it's converted, so it doesn't fill your disk.
+
+### Updating
+
+- Version 1.1.3 updates by itself the next time you start it. Older versions show an Update button.
+- Your designs, vehicle projects, saved parts and settings stay. The old program's files are cleaned up for you.
+
 ## 1.1.3
 
 - Updates are now required. Every time the program starts it checks for a new version and, if there is one, downloads and installs it by itself before opening.
