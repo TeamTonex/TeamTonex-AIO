@@ -36,6 +36,8 @@
       "applicationCategory": "DesignApplication",
       "applicationSubCategory": "FiveM server tools",
       "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "1.5.0",
+      "fileSize": "44 MB",
       "description": "Free all-in-one program for FiveM servers: custom clothing and EUP-style uniforms, backpacks and vests, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods.com to FiveM resource converter.",
       "url": "https://teamtonex.github.io/TeamTonex-AIO/",
       "downloadUrl": "https://github.com/TeamTonex/TeamTonex-AIO/releases/latest",
@@ -44,7 +46,8 @@
       "screenshot": [
         "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-clothing-creator.jpg",
         "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-vinewood-sign-editor.jpg",
-        "https://teamtonex.github.io/TeamTonex-AIO/img/gta5-mods-to-fivem-converter.jpg"
+        "https://teamtonex.github.io/TeamTonex-AIO/img/gta5-mods-to-fivem-converter.jpg",
+        "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-vehicle-editor-police-lights.jpg"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
       "author": { "@type": "Organization", "name": "TeamTonex", "url": "https://github.com/TeamTonex" }
@@ -167,15 +170,15 @@
 
 <main>
   <div class="hero wrap">
-    <span class="eyebrow">Free for FiveM servers</span>
+    <span class="eyebrow">Version 1.5, rewritten in Rust</span>
     <h1>FiveM clothing creator, vehicle editor and mod converter in one</h1>
     <p class="lead">Make custom clothing, EUP-style uniforms and backpacks, put your server's name on the Vinewood sign, add sirens and LED lightbars to cars, and turn gta5-mods.com downloads into FiveM resources. Every tab exports a ready resource.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/TeamTonex/TeamTonex-AIO/releases/latest">Download for Windows</a>
       <a class="btn ghost" href="https://github.com/TeamTonex/TeamTonex-AIO">View on GitHub</a>
     </div>
-    <p class="small">Windows 10 or 11 and your own copy of GTA V. No account, nothing to pay.</p>
-    <div class="shot"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" alt="TeamTonex AIO clothing creator: a FiveM t-shirt painted with a gradient on the male freemode body"></div>
+    <p class="small">Free for Windows 10 and 11, with your own copy of GTA V. No account, nothing to pay. <a href="https://github.com/TeamTonex/TeamTonex-AIO/blob/main/CHANGELOG.md">What's new in 1.5</a></p>
+    <div class="shot"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" alt="TeamTonex AIO clothing creator: a FiveM denim jacket painted with a gradient on the male freemode body"></div>
   </div>
 
   <section id="tabs">
@@ -201,11 +204,12 @@
           <ul>
             <li>Any piece from your own GTA V for the male or female freemode body, or a clothing pack you downloaded.</li>
             <li>Paint in layers: colour, gradient, pattern, images, text and drawing, live on the body in 3D.</li>
+            <li>Fabrics that look real: denim, leather, knit, satin, puffer and tactical nylon, with worn edges, stains and stitched seams.</li>
             <li>Reshape pieces, cut sleeves, make bags and vests from scratch.</li>
             <li>Exports a streamed clothing resource with the names FiveM expects.</li>
           </ul>
         </div>
-        <div class="pic"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" loading="lazy" alt="Custom FiveM t-shirt with a gradient layer in the TeamTonex AIO clothing creator"></div>
+        <div class="pic"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" loading="lazy" alt="Custom FiveM denim jacket with a gradient layer in the TeamTonex AIO clothing creator"></div>
       </div>
       <div class="feature" style="--c: var(--sign)">
         <div class="copy">
@@ -216,7 +220,7 @@
             <li>Exported as a map resource that replaces the old letters.</li>
           </ul>
         </div>
-        <div class="pic"><img src="img/fivem-vinewood-sign-editor.jpg" width="1600" height="875" loading="lazy" alt="Custom Vinewood sign for FiveM: MY SERVER letters on the real Vinewood hill"></div>
+        <div class="pic"><img src="img/fivem-vinewood-sign-editor.jpg" width="1600" height="900" loading="lazy" alt="Custom Vinewood sign for FiveM: MY SERVER letters on the real Vinewood hill"></div>
       </div>
       <div class="feature" style="--c: var(--mods)">
         <div class="copy">
@@ -228,21 +232,20 @@
             <li>Big textures are made smaller so players load less.</li>
           </ul>
         </div>
-        <div class="pic"><img src="img/gta5-mods-to-fivem-converter.jpg" width="1600" height="900" loading="lazy" alt="A gta5-mods.com car converted to a FiveM resource in TeamTonex AIO"></div>
+        <div class="pic"><img src="img/gta5-mods-to-fivem-converter.jpg" width="1600" height="900" loading="lazy" alt="A mod converted to a FiveM resource in TeamTonex AIO, with the cars found in it"></div>
       </div>
       <div class="feature" style="--c: var(--vehicle)">
         <div class="copy">
-          <h3>Sirens and LED lightbars</h3>
+          <h3>Vehicles, sirens and LED lightbars</h3>
           <ul>
-            <li>Draw a line on the car and pick a light set made to fit it, with a live preview.</li>
+            <li>Paint, rims, tint, underglow, body kits, and a livery over the whole car.</li>
+            <li>Pick colours and a flash, then a ready set, or draw a line on the car and pick lights made to fit it.</li>
             <li>LED strips bend with the body. Pick the pattern and how many flashes each side gets.</li>
             <li>Ready-made sets: patrol, interceptor, unmarked, detective, fire, tow.</li>
             <li>Siren bones are added to cars that have none.</li>
           </ul>
         </div>
-        <div class="pic" style="padding: 28px; display: grid; place-items: center; min-height: 220px;">
-          <img src="img/logo.svg" width="160" height="160" loading="lazy" alt="">
-        </div>
+        <div class="pic"><img src="img/fivem-vehicle-editor-police-lights.jpg" width="1600" height="900" loading="lazy" alt="FiveM vehicle editor: a car with a police roof bar, grille lights and rear lights"></div>
       </div>
     </div>
   </section>
