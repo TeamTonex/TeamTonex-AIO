@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <b>New in 1.5:</b> rewritten in Rust, lighter on memory, with real fabrics for clothing and simpler emergency lights. <a href="CHANGELOG.md">See what changed</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/TeamTonex/TeamTonex-AIO/releases/latest"><b>Download the latest version</b></a>
   &nbsp;·&nbsp;
   <a href="https://teamtonex.github.io/TeamTonex-AIO/">Website</a>
@@ -17,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screens/fivem-clothing-creator.jpg" width="820" alt="TeamTonex AIO clothing creator: a FiveM t-shirt painted with a gradient on the male freemode body">
+  <img src="assets/screens/fivem-clothing-creator.jpg" width="820" alt="TeamTonex AIO clothing creator: a FiveM denim jacket painted with a gradient on the male freemode body">
 </p>
 
 ---
@@ -39,6 +43,8 @@ Every tab exports a ready FiveM resource. Drop it into your server's `resources`
 
 - Pick any piece from your own copy of GTA V for the male or female freemode body, or import a clothing pack you downloaded.
 - Paint in layers: colour, gradient, pattern, images, text and drawing, then see it on the body in 3D.
+- Fabrics that look real: denim, leather, knit, satin, puffer, tactical nylon and more, with worn edges, stains and stitched seams.
+- Check it in a studio, in sunshine, at sunset or at night, and save a picture of it with a see-through background.
 - Reshape pieces, cut sleeves, or make bags and vests from scratch.
 - Export a streamed clothing resource with the names FiveM expects, ready for your clothing menu.
 
@@ -53,15 +59,20 @@ Every tab exports a ready FiveM resource. Drop it into your server's `resources`
 
 ### Vehicles and emergency lights
 
-- Draw a line on the car and pick one of the light sets made to fit it, with a live preview.
+<p align="center">
+  <img src="assets/screens/fivem-vehicle-editor-police-lights.jpg" width="820" alt="FiveM vehicle editor: a car with a police roof bar, grille lights and rear lights flashing red and blue">
+</p>
+
+- Paint from the game's own colours, rims, window tint, underglow, badges and body kits, and a livery over the whole car.
+- Pick colours and a flash, then a ready set: patrol, interceptor, unmarked, detective, fire, tow.
+- Or draw a line on the car and pick one of the light sets made to fit it, with a live preview.
 - LED strips and lightbars bend with the body. Choose the pattern (split, sweep, centre out and more) and how many flashes each side gets.
-- Ready-made sets: patrol, interceptor, unmarked, detective, fire, tow.
 - Cars without siren bones get them added, so any car can carry sirens.
 
 ### gta5-mods to FiveM converter
 
 <p align="center">
-  <img src="assets/screens/gta5-mods-to-fivem-converter.jpg" width="820" alt="gta5-mods.com car converted to a FiveM resource, with streamed files, data files and server lines">
+  <img src="assets/screens/gta5-mods-to-fivem-converter.jpg" width="820" alt="A mod converted to a FiveM resource, with streamed files, data files and the cars found in it">
 </p>
 
 - Paste a gta5-mods.com link, click Download on the page that opens, and the mod is converted as soon as it arrives. A file you downloaded earlier works too: .zip, .rar, .7z, .oiv or .rpf.
@@ -73,9 +84,9 @@ Every tab exports a ready FiveM resource. Drop it into your server's `resources`
 
 1. Download `TeamTonex-AIO-win64.zip` from [Releases](https://github.com/TeamTonex/TeamTonex-AIO/releases/latest).
 2. Unzip it anywhere you can write to (not `Program Files`).
-3. Run `TeamTonex AIO.exe`.
+3. Run `TeamTonex AIO.exe`. Keep the `fmtool` folder next to it.
 
-You need Windows 10 or 11 and your own copy of GTA V. The game is only read; nothing in it changes.
+You need Windows 10 or 11 and your own copy of GTA V. The game is only read; nothing in it changes. The interface uses Microsoft Edge WebView2, which is already on most computers; if it's missing, the program opens the page to get it.
 
 ## Updates
 
@@ -95,6 +106,9 @@ In the Mods tab, paste the car's gta5-mods.com link and click Download on the pa
 
 **How do I add sirens or an LED lightbar to a FiveM car?**
 Open the car in the Vehicles tab, go to Lights, and either draw a line where the lights should go or pick a ready-made set. The program adds siren bones if the car has none and writes the `carcols.meta` siren setting.
+
+**Is it heavy on the computer?**
+No. Since 1.5 the program is written in Rust and takes about 90 MB on disk. The tabs use a few hundred MB of memory; the Sign tab needs the most, because it shows the real hill, and gives it back when you leave.
 
 **Is it really free?**
 Yes. There is no account, no watermark and nothing to pay.
