@@ -13,6 +13,7 @@ body:
         - Vests
         - Sign
         - Vehicles
+        - Interiors
         - Mods
         - Something new
     validations:
