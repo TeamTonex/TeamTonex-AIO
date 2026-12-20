@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TeamTonex AIO: Free FiveM Clothing Creator and Mod Converter</title>
-<meta name="description" content="Free FiveM tool for Windows: custom clothing and EUP, backpacks, a custom Vinewood sign, cars with sirens, and a gta5-mods to FiveM converter.">
+<title>TeamTonex AIO: Free FiveM Clothing Creator, MLO Builder and Mod Converter</title>
+<meta name="description" content="Free FiveM tool for Windows: custom clothing and EUP, backpacks, an MLO interior and shell builder, a custom Vinewood sign, cars with sirens, and a gta5-mods to FiveM converter.">
 <link rel="canonical" href="https://teamtonex.github.io/TeamTonex-AIO/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#000000">
@@ -36,15 +36,16 @@
       "applicationCategory": "DesignApplication",
       "applicationSubCategory": "FiveM server tools",
       "operatingSystem": "Windows 10, Windows 11",
-      "softwareVersion": "1.5.0",
+      "softwareVersion": "1.6.0",
       "fileSize": "44 MB",
-      "description": "Free all-in-one program for FiveM servers: custom clothing and EUP-style uniforms, backpacks and vests, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods.com to FiveM resource converter.",
+      "description": "Free all-in-one program for FiveM servers: custom clothing and EUP-style uniforms, backpacks and vests, an MLO interior and housing shell builder, a custom Vinewood sign, a vehicle editor with sirens and LED lightbars, and a gta5-mods.com to FiveM resource converter.",
       "url": "https://teamtonex.github.io/TeamTonex-AIO/",
       "downloadUrl": "https://github.com/TeamTonex/TeamTonex-AIO/releases/latest",
       "softwareHelp": "https://github.com/TeamTonex/TeamTonex-AIO/discussions",
       "image": "https://teamtonex.github.io/TeamTonex-AIO/img/social-preview.png",
       "screenshot": [
         "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-clothing-creator.jpg",
+        "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-mlo-interior-builder.jpg",
         "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-vinewood-sign-editor.jpg",
         "https://teamtonex.github.io/TeamTonex-AIO/img/gta5-mods-to-fivem-converter.jpg",
         "https://teamtonex.github.io/TeamTonex-AIO/img/fivem-vehicle-editor-police-lights.jpg"
@@ -57,6 +58,8 @@
       "mainEntity": [
         { "@type": "Question", "name": "How do I make custom clothing for FiveM?",
           "acceptedAnswer": { "@type": "Answer", "text": "Open the Clothing tab in TeamTonex AIO, pick a piece, paint it or add your own image, and press Export for FiveM. You get a resource with the clothing already named the way FiveM streams it. Put it in your server's resources folder and add ensure to server.cfg." } },
+        { "@type": "Question", "name": "How do I make an MLO interior for FiveM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Open the Interiors tab in TeamTonex AIO, start from a ready interior or draw your own rooms, add doors, furniture and lights, and pick where it stands on the map. Export for FiveM gives you a resource with the interior, its collision and its map files. A shell for housing scripts is made the same way." } },
         { "@type": "Question", "name": "How do I convert a gta5-mods car to FiveM?",
           "acceptedAnswer": { "@type": "Answer", "text": "In the Mods tab, paste the car's gta5-mods.com link and click Download on the page that opens, or pick a .zip, .rar, .7z, .oiv or .rpf you already downloaded. The program unpacks the dlc.rpf and writes the fxmanifest.lua, the stream folder, the meta files and the car's name." } },
         { "@type": "Question", "name": "How do I add sirens or an LED lightbar to a FiveM car?",
@@ -76,7 +79,7 @@
   :root {
     --bg: #000; --panel: #0b0c0e; --raised: #17191d; --line: #ffffff1a;
     --text: #f5f6f7; --muted: #9ea4ae; --faint: #6c727c;
-    --bag: #ff9d45; --suit: #38c6f4; --vest: #a3e635; --sign: #f472b6; --vehicle: #a78bfa; --mods: #facc15;
+    --bag: #ff9d45; --suit: #38c6f4; --vest: #a3e635; --sign: #f472b6; --vehicle: #a78bfa; --mods: #facc15; --interior: #2dd4bf;
     --accent: var(--vehicle);
     --display: 'Rajdhani', Inter, system-ui, sans-serif;
     --cut-12: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
@@ -170,20 +173,20 @@
 
 <main>
   <div class="hero wrap">
-    <span class="eyebrow">Version 1.5, rewritten in Rust</span>
-    <h1>FiveM clothing creator, vehicle editor and mod converter in one</h1>
-    <p class="lead">Make custom clothing, EUP-style uniforms and backpacks, put your server's name on the Vinewood sign, add sirens and LED lightbars to cars, and turn gta5-mods.com downloads into FiveM resources. Every tab exports a ready resource.</p>
+    <span class="eyebrow">Version 1.6, now with Interiors</span>
+    <h1>FiveM clothing creator, MLO builder, vehicle editor and mod converter in one</h1>
+    <p class="lead">Make custom clothing, EUP-style uniforms and backpacks, build MLO interiors and housing shells, put your server's name on the Vinewood sign, add sirens and LED lightbars to cars, and turn gta5-mods.com downloads into FiveM resources. Every tab exports a ready resource.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/TeamTonex/TeamTonex-AIO/releases/latest">Download for Windows</a>
       <a class="btn ghost" href="https://github.com/TeamTonex/TeamTonex-AIO">View on GitHub</a>
     </div>
-    <p class="small">Free for Windows 10 and 11, with your own copy of GTA V. No account, nothing to pay. <a href="https://github.com/TeamTonex/TeamTonex-AIO/blob/main/CHANGELOG.md">What's new in 1.5</a></p>
+    <p class="small">Free for Windows 10 and 11, with your own copy of GTA V. No account, nothing to pay. <a href="https://github.com/TeamTonex/TeamTonex-AIO/blob/main/CHANGELOG.md">What's new in 1.6</a></p>
     <div class="shot"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" alt="TeamTonex AIO clothing creator: a FiveM denim jacket painted with a gradient on the male freemode body"></div>
   </div>
 
   <section id="tabs">
     <div class="wrap">
-      <h2>Six tabs, one program</h2>
+      <h2>Seven tabs, one program</h2>
       <p class="sub">Works with QBCore, Qbox, ESX and standalone servers. Drop the exported folder into <code>resources</code> and add <code>ensure</code> to <code>server.cfg</code>.</p>
       <div class="tabs">
         <article class="tab" style="--c: var(--bag)"><h3>Bags</h3><p>Custom backpacks and bags for FiveM, from the game's own, from a clothing pack, from scratch or from a photo.</p></article>
@@ -191,6 +194,7 @@
         <article class="tab" style="--c: var(--vest)"><h3>Vests</h3><p>Vests with pouches for police, EMS and EUP-style outfits.</p></article>
         <article class="tab" style="--c: var(--sign)"><h3>Sign</h3><p>Your own letters and logo on the real Vinewood hill, checked by day and night.</p></article>
         <article class="tab" style="--c: var(--vehicle)"><h3>Vehicles</h3><p>Parts, rims, badges, paint and liveries, body shape, handling, sirens and LED lightbars.</p></article>
+        <article class="tab" style="--c: var(--interior)"><h3>Interiors</h3><p>MLO interiors and housing shells: rooms, stairs, doors that open, furniture and lights, in a building of the game or anywhere on the map.</p></article>
         <article class="tab" style="--c: var(--mods)"><h3>Mods</h3><p>Any gta5-mods.com mod, RPF or .oiv turned into a FiveM resource.</p></article>
       </div>
     </div>
@@ -210,6 +214,19 @@
           </ul>
         </div>
         <div class="pic"><img src="img/fivem-clothing-creator.jpg" width="1600" height="900" loading="lazy" alt="Custom FiveM denim jacket with a gradient layer in the TeamTonex AIO clothing creator"></div>
+      </div>
+      <div class="feature" style="--c: var(--interior)">
+        <div class="copy">
+          <h3>FiveM MLO and shell builder</h3>
+          <ul>
+            <li>Draw rooms on a plan and see them in 3D: L, T, U and round rooms, floors, a basement, stairs and slanting ceilings.</li>
+            <li>Start from a ready interior: apartment, office, police station, clinic, shop, bar, garage and more.</li>
+            <li>Doors that open or lock with E for certain jobs, furniture from the game's own props, and light for day and night.</li>
+            <li>Click a building on the real map to put the front door in its wall; the export opens the wall and its collision.</li>
+            <li>Exports a walk-in interior (MLO) or a shell for housing scripts, read back and checked.</li>
+          </ul>
+        </div>
+        <div class="pic"><img src="img/fivem-mlo-interior-builder.jpg" width="1600" height="900" loading="lazy" alt="FiveM MLO builder in TeamTonex AIO: a furnished bar interior at night with coloured lights"></div>
       </div>
       <div class="feature" style="--c: var(--sign)">
         <div class="copy">
@@ -266,6 +283,7 @@
     <div class="wrap">
       <h2>FAQ</h2>
       <details><summary>How do I make custom clothing for FiveM?</summary><p>Open the Clothing tab, pick a piece, paint it or add your own image, and press Export for FiveM. You get a resource with the clothing already named the way FiveM streams it. Put it in <code>resources</code>, add <code>ensure</code> to <code>server.cfg</code>, and it shows up in your clothing menu.</p></details>
+      <details><summary>How do I make an MLO interior for FiveM?</summary><p>Open the Interiors tab, start from a ready interior or draw your own rooms, add doors, furniture and lights, and pick where it stands on the map. Export for FiveM gives you a resource with the interior, its collision and its map files. A shell for housing scripts is made the same way.</p></details>
       <details><summary>How do I convert a gta5-mods car to FiveM?</summary><p>In the Mods tab, paste the car's gta5-mods.com link and click Download on the page that opens, or pick the file you already downloaded. The program unpacks the archive and its <code>dlc.rpf</code>, and writes the <code>fxmanifest.lua</code>, <code>stream</code> folder, meta files and the car's name for you. When a car comes as Add-On and Replace, only the Add-On is used.</p></details>
       <details><summary>How do I add sirens or an LED lightbar to a FiveM car?</summary><p>Open the car in the Vehicles tab, go to Lights, and draw a line where the lights should go or pick a ready-made set. Siren bones are added if the car has none, and the siren setting is written to <code>carcols.meta</code>.</p></details>
       <details><summary>Is it really free?</summary><p>Yes. There is no account, no watermark and nothing to pay.</p></details>
