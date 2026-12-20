@@ -1,5 +1,58 @@
 # Changelog
 
+## 1.6.0
+
+A new tab: Interiors. Draw the rooms, furnish them with the game's own props, and export a walk-in interior (MLO) or a shell for your housing script.
+
+### Interiors
+
+- Two kinds of export. A walk-in interior stands at a place on the map, with rooms, the doorways the game looks through, collision and lights. A shell is one model with its collision and a list of where its doors are, for housing scripts.
+- Draw on a plan and see it in 3D beside it. Walk through the rooms before you export.
+- Start from a ready interior: studio flat, apartment, motel room, office, police station, clinic, gym, shop, bar, garage or warehouse. Each one is an ordinary design you can change, or add to a design you already have.
+
+### Rooms
+
+- Room shapes: rectangle, L, T, U, cut corners, a bay and round. Drag corners and walls, and double-click a wall for a new corner.
+- Floors above and a basement below, with stairs between them: straight, L or U, with their pitch, width, landing and handrails.
+- Ceilings that are flat, slanting or with two slopes from a ridge. Columns, square or round, and low walls.
+- Copy, paste and duplicate rooms with Ctrl+C, Ctrl+V and Ctrl+D, turned or mirrored, also from one design into another. Copy a whole level or repeat it above.
+
+### Doors and windows
+
+- Doors, open passages, windows and garage doors in any wall.
+- Doors that open: pick one of the game's own doors from a list with pictures, best fit first. It can be pushed open, open by itself (garage doors), or be locked and unlocked with E.
+- A lock can be kept to certain jobs, read from ESX or QBCore, and stays the same for every player on the server.
+
+### Surfaces and furniture
+
+- 21 surfaces for floors, walls and ceilings, in any colour: wood, parquet, tiles, mosaic, terrazzo, marble, carpet, brick, concrete and more. Each wall can have its own.
+- Your own surfaces: make a tile pattern from a few choices, or bring a picture.
+- Furnish with the game's own props, shown with pictures, with search, recent and starred ones. Their models stay in the game and are not copied.
+- 17 furniture sets, such as a kitchen, a bedroom or an office desk, placed against a wall in one click. Save your own sets too.
+
+### Light
+
+- Ceiling lamps with their colour, brightness and reach.
+- Eight ready looks for a room, from Warm home and Office white to Dim bar and Club colours. One click hangs the lamps and sets how bright the walls are.
+- Lamps can burn always, only at night or only by day, and daylight can come in through the windows.
+- Plain, Day and Night over the 3D view show how it will look.
+
+### In the game's world
+
+- The 3D view shows the real map around the place, read from your own game. Fly through it and click a building to put the front door in its wall.
+- The export opens that building's wall and collision for your doorways and clears the rooms behind them. The changed copies of the game's files are made on your computer from your own game.
+- A hidden way in: the building keeps its look and only stops being solid there.
+- The building's outline is drawn on the plan with its lengths, and Fill the building makes the room as big as it allows.
+
+### Export
+
+- The resource comes with everything it needs: fxmanifest.lua, the map and type files, collision, textures, interiorproxies.meta, the door scripts, a README and a test command that takes you to the front door.
+- The game's own collision is cleared out of your rooms, so nobody bumps into something they can't see. If something can't be moved, the export names it.
+- Textures are kept small: packed, with smaller copies for distance, and the export says how much of the game's memory they take.
+- After every export the program reads the files back and checks that they fit together: the manifest, the scripts, the models, the collision, the rooms and doorways, and the textures. This check now runs in the other tabs too.
+
+Interiors is new in this version. If something looks wrong in game, tell us from Settings > Help.
+
 ## 1.5.0
 
 The program is rewritten in Rust, every tab has a tidier look, and the clothing and vehicle editors got a lot of new tools.
