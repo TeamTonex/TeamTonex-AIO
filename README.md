@@ -2,14 +2,14 @@
   <img src="assets/logo.png" width="120" alt="TeamTonex AIO logo">
 </p>
 
-<h1 align="center">TeamTonex AIO: free FiveM clothing creator, vehicle editor and mod converter</h1>
+<h1 align="center">TeamTonex AIO: free FiveM clothing creator, MLO interior builder, vehicle editor and mod converter</h1>
 
 <p align="center">
-  One free Windows program for FiveM servers. Make custom clothing, EUP-style uniforms, backpacks and vests, put your own letters on the Vinewood sign, edit cars and add emergency lights, and turn gta5-mods.com downloads into FiveM resources.
+  One free Windows program for FiveM servers. Make custom clothing, EUP-style uniforms, backpacks and vests, build MLO interiors and housing shells, put your own letters on the Vinewood sign, edit cars and add emergency lights, and turn gta5-mods.com downloads into FiveM resources.
 </p>
 
 <p align="center">
-  <b>New in 1.5:</b> rewritten in Rust, lighter on memory, with real fabrics for clothing and simpler emergency lights. <a href="CHANGELOG.md">See what changed</a>
+  <b>New in 1.6:</b> the Interiors tab. Draw rooms, furnish them with the game's own props and export an MLO or a shell. <a href="CHANGELOG.md">See what changed</a>
 </p>
 
 <p align="center">
@@ -35,6 +35,7 @@
 | **Vests** | Vests with pouches, for police and EUP-style outfits |
 | **Sign** | Your own letters and logo on the real Vinewood hill, day and night |
 | **Vehicles** | A FiveM vehicle editor: parts, rims, badges, paint and liveries, body shape, handling, sirens and LED lightbars |
+| **Interiors** | MLO interiors and housing shells: rooms, stairs, doors that open, furniture, lights, put into a building of the game or anywhere on the map |
 | **Mods** | Any gta5-mods.com mod, RPF or .oiv turned into a FiveM resource |
 
 Every tab exports a ready FiveM resource. Drop it into your server's `resources` folder and add `ensure name` to `server.cfg`. It works with QBCore, Qbox, ESX and standalone servers.
@@ -69,6 +70,19 @@ Every tab exports a ready FiveM resource. Drop it into your server's `resources`
 - LED strips and lightbars bend with the body. Choose the pattern (split, sweep, centre out and more) and how many flashes each side gets.
 - Cars without siren bones get them added, so any car can carry sirens.
 
+### FiveM MLO and shell builder
+
+<p align="center">
+  <img src="assets/screens/fivem-mlo-interior-builder.jpg" width="820" alt="FiveM MLO builder: a furnished bar interior at night with coloured lights, drawn on a plan and shown in 3D">
+</p>
+
+- Draw rooms on a plan and see them in 3D: L, T, U and round rooms, floors, a basement, stairs, slanting ceilings and columns.
+- Start from a ready interior (apartment, office, police station, clinic, shop, bar, garage and more) or from one empty room.
+- Doors, windows and garage doors. Doors can be the game's own and open, or lock with E for certain jobs.
+- Furnish with the game's own props and ready furniture sets, and light the rooms with ready looks for day and night.
+- Click a building on the real map to put the front door in its wall. The export opens the wall and its collision for you.
+- Export a walk-in interior (MLO) or a shell for your housing script. The files are read back and checked before you put them on a server.
+
 ### gta5-mods to FiveM converter
 
 <p align="center">
@@ -100,6 +114,9 @@ The only things the program connects to are GitHub, for updates, and the mod pag
 
 **How do I make custom clothing for FiveM?**
 Open the Clothing tab, pick a piece, paint it or add your own image, and press Export for FiveM. You get a resource with the clothing already named the way FiveM streams it. Put it in `resources`, add `ensure` to `server.cfg`, and it shows up in your clothing menu.
+
+**How do I make an MLO interior for FiveM?**
+Open the Interiors tab, start from a ready interior or draw your own rooms, add doors, furniture and lights, and pick where it stands on the map. Export for FiveM gives you a resource with the interior, its collision and its map files. A shell for housing scripts is made the same way.
 
 **How do I convert a gta5-mods car to FiveM?**
 In the Mods tab, paste the car's gta5-mods.com link and click Download on the page that opens, or pick the file you already downloaded. The program unpacks the archive and its `dlc.rpf`, and writes the `fxmanifest.lua`, `stream` folder, meta files and the car's name for you.
