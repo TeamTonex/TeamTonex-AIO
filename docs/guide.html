@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeamTonex AIO guide: make FiveM clothing, interiors, cars and signs</title>
+<meta name="description" content="How to make FiveM vests, bags, masks and other clothing, MLO interiors, cars with sirens and a Vinewood sign with TeamTonex AIO, and how to put them on your server.">
+<link rel="canonical" href="https://teamtonex.github.io/TeamTonex-AIO/guide.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="TeamTonex AIO">
+<meta property="og:title" content="TeamTonex AIO guide: make FiveM clothing, interiors, cars and signs">
+<meta property="og:description" content="How to make FiveM vests, bags, masks and other clothing, MLO interiors, cars with sirens and a Vinewood sign with TeamTonex AIO, and how to put them on your server.">
+<meta property="og:url" content="https://teamtonex.github.io/TeamTonex-AIO/guide.html">
+<meta property="og:image" content="https://teamtonex.github.io/TeamTonex-AIO/img/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/logo.svg" alt="" width="30" height="30">TeamTonex AIO</a>
+    <nav>
+      <a class="far" href="./#tabs">Features</a>
+      <a href="guide.html">Guide</a>
+      <a class="far" href="./#faq">FAQ</a>
+      <a class="far" href="https://github.com/TeamTonex/TeamTonex-AIO">GitHub</a>
+      <a href="https://github.com/TeamTonex/TeamTonex-AIO/releases/latest">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <aside class="toc">
+        <a href="#start">Getting started</a>
+        <a href="#clothing">Clothing</a>
+        <a href="#server">On your server</a>
+        <a href="#test">Test commands</a>
+        <a href="#sign">Sign</a>
+        <a href="#vehicles">Vehicles</a>
+        <a href="#interiors">Interiors</a>
+        <a href="#mods">Mods</a>
+        <a href="#trouble">If something is wrong</a>
+  </aside>
+  <article>
+    <h1>Guide</h1>
+    <p>From the first start to clothing, interiors, cars and a sign on your server. For version 1.7.</p>
+      <section id="start">
+<h2>Getting started</h2>
+<ol>
+  <li>Download <code>TeamTonex-AIO-win64.zip</code> from <a href="https://github.com/TeamTonex/TeamTonex-AIO/releases/latest">Releases</a> and unzip it anywhere you can write to, not <code>Program Files</code>.</li>
+  <li>Run <code>TeamTonex AIO.exe</code>. Keep the <code>fmtool</code> folder next to it.</li>
+  <li>If your GTA V isn't found, the program asks for its folder. The game is only read; nothing in it changes.</li>
+</ol>
+<p>Your work is saved by itself. <b>My designs</b> has everything you made, with a search. <b>Settings</b> has the folders, and under <b>Keyboard</b> all the shortcuts.</p>
+<p>If you test on your own computer, set <b>Settings &gt; Your server</b> to your server's resources folder. Every export is then copied there too, and the program can add the <code>ensure</code> line to <code>server.cfg</code>.</p>
+      </section>
+      <section id="clothing" style="--c: var(--suit)">
+<h2>Clothing</h2>
+<p>Choose male or female, then a slot: Top, Pants, Shoes, Mask, Accessories, Vest or Bag. You can wear one piece in each slot and export them all together.</p>
+<h3>Start from a piece of the game</h3>
+<p><b>Pieces</b> shows what your own copy of GTA V has. Pick one, then paint it: colour, gradient, pattern, fabric, wear, images, text and drawing. Every change is a layer on the right, which you can move, hide or remove.</p>
+<h3>Start from a ready vest, bag or mask</h3>
+<ol>
+  <li>Choose Vest, Bag or Mask and open <b>Create</b>.</li>
+  <li>Pick a ready type, or a whole set under <b>Ready sets</b>: Services, Gangs or Mafia.</li>
+  <li>Under <b>Shape &gt; Build</b> change its colours and switch its parts on and off.</li>
+</ol>
+<figure><img src="img/fivem-mask-bandana-creator.jpg" width="1600" height="900" loading="lazy" alt="A purple face bandana in the TeamTonex AIO clothing creator, with the ready masks on the left and its colours on the right"></figure>
+<h3>Words and logos</h3>
+<p>Vests and most bags have places for words, such as the chest, the name tag and the back. Type in the box, or press <b>Logo</b> next to it and pick your own picture; a PNG with a see-through background looks best. Both are layers, so under <b>Paint</b> you can move them or give the words an outline. For small words that have to be sharp, choose texture size 2048 in Settings before you pick the piece.</p>
+<h3>What goes over what</h3>
+<p>A vest goes on over the top worn with it, and a bag goes on over the vest. The vest is let out for the top you see in the program, so before you export, put on the kind of top your players will wear under it. A vest made over a jacket also fits over a T-shirt, a little looser.</p>
+<h3>Your own sets</h3>
+<p>Under <b>Ready sets &gt; Mine</b> press <b>Save what I have on</b>. Everything the character wears is kept as one set, with its colours, words and logos, and you can put it on again in any design.</p>
+<h3>More colours of one piece</h3>
+<p>Press <b>+</b> beside Colours above the layers. Each colour is a texture of the same piece, up to 12, and players choose between them in the clothing menu.</p>
+      </section>
+      <section id="server">
+<h2>On your server</h2>
+<ol>
+  <li>Press <b>Export for FiveM</b> and give the resource a name.</li>
+  <li>Put the folder in your server's <code>resources</code>.</li>
+  <li>Add <code>ensure your_name</code> to <code>server.cfg</code> and restart the server.</li>
+  <li>Join again. New clothing is only read when you join.</li>
+</ol>
+<p>Clothing is added next to the game's own, never in place of it. Look for it at the end of the list in your clothing menu. The program reads the finished files back and tells you if something doesn't fit together.</p>
+<p class="note">If you add, remove or reorder clothing packs, the numbers of the ones after them move. Saved outfits in a menu that remembers numbers can then show the wrong piece.</p>
+      </section>
+      <section id="test">
+<h2>Test commands</h2>
+<p>For clothing, tick <b>Add test commands</b> in the export window. Use them on your own test server only, and export again without them for players.</p>
+<div class="scroll"><table>
+<tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>/try_your_name</code></td><td>Puts on everything in the resource and says which numbers it got</td></tr>
+<tr><td><code>/fs_packs</code></td><td>Says if the pack is loaded</td></tr>
+<tr><td><code>/fs_ped m</code> or <code>f</code></td><td>Turns you into the male or female freemode character</td></tr>
+<tr><td><code>/fs_set 9 12</code></td><td>Puts on number 12 of component 9; a third number is the colour</td></tr>
+<tr><td><code>/fs_next 9</code>, <code>/fs_prev 9</code></td><td>The next or the previous number</td></tr>
+<tr><td><code>/fs_last 9</code></td><td>The last number, where added clothing ends up</td></tr>
+<tr><td><code>/fs_info</code></td><td>What you are wearing now</td></tr>
+<tr><td><code>/fs_hits</code></td><td>Reports the health and armour each hit takes, to see that clothing changes nothing</td></tr>
+</table></div>
+<p>Components: 1 mask, 4 pants, 5 bag, 6 shoes, 7 accessories, 9 vest, 11 top.</p>
+<p>An interior has its own command, <code>/your_name</code>, which takes you to its front door.</p>
+      </section>
+      <section id="sign" style="--c: var(--sign)">
+<h2>Sign</h2>
+<ol>
+  <li>Under <b>Text</b> write your words. Each word has its own colour, and there is room for a second line.</li>
+  <li>Add a picture under <b>Logo</b>, and change the letters under <b>Look</b>.</li>
+  <li>Drag parts in the picture to move them, use the corners for size and the top handle to turn them.</li>
+  <li>Look at it by <b>Day</b> and <b>Night</b>, and <b>From the city</b>.</li>
+</ol>
+<p>The hill is read from your own game, so the first look takes a moment.</p>
+      </section>
+      <section id="vehicles" style="--c: var(--vehicle)">
+<h2>Vehicles</h2>
+<ol>
+  <li>Press <b>Open vehicle</b> and pick a car: its <code>.yft</code> and <code>.ytd</code>.</li>
+  <li><b>Look</b> has paint, livery, rims and tint. <b>Body</b> changes the shape. <b>Add</b> puts on parts and badges.</li>
+  <li>For emergency lights open <b>Lights</b>, pick colours and a flash, and choose a ready set. Or press <b>Draw lights on the car</b>, draw a line, and pick what goes there.</li>
+  <li>Press <b>Flash</b> to see them work, then export.</li>
+</ol>
+<p>A car can have up to 20 lights. If it has no siren bones, they are added.</p>
+      </section>
+      <section id="interiors" style="--c: var(--interior)">
+<h2>Interiors</h2>
+<ol>
+  <li>Press <b>Ready interiors</b> and start from one, or draw rooms on the plan.</li>
+  <li>Choose the kind: a <b>walk-in interior</b> (MLO) that stands on the map, or a <b>shell</b> for your housing script.</li>
+  <li>Add doors, windows and stairs, furnish the rooms, and pick a light look for each.</li>
+  <li>Under <b>Where it stands</b>, paste coordinates, or show the game's world and click a building to put the front door in its wall.</li>
+  <li><b>Walk</b> through it with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> and the mouse, then export.</li>
+</ol>
+<p>Two resources that change the same building clash with each other. The README in the export lists which of the game's files it changes.</p>
+      </section>
+      <section id="mods" style="--c: var(--mods)">
+<h2>Mods</h2>
+<ol>
+  <li>Paste a gta5-mods.com link, press <b>Open mod page</b> and click Download there. The rest happens by itself. Or pick a file you already have: .zip, .rar, .7z, .oiv or .rpf.</li>
+  <li>Choose how big textures may stay. 2048 is a good start.</li>
+  <li>Press <b>Open folder</b> and put it on your server. Its README has the spawn names and the lines for QBCore, Qbox and ESX.</li>
+</ol>
+<p>Mods belong to their authors. Check what each one allows before you share or sell the result. Single-player scripts (<code>.asi</code>, <code>.dll</code>) can't run on FiveM and are left out.</p>
+      </section>
+      <section id="trouble">
+<h2>If something is wrong</h2>
+<h3>The clothing isn't in my menu</h3>
+<p>Check the <code>ensure</code> line, restart the server and join again. Then type <code>/fs_packs</code>, if you exported with test commands. Some menus have their own limit on how many numbers they show; raise it in the menu's settings.</p>
+<h3>Hair comes through a mask, or is gone after taking it off</h3>
+<p>Turn on <b>Hide hair under it</b> on the mask and export again. The hair is put away only while the mask is on, so take the mask off before you save your character in a clothing menu. Otherwise the menu may save it without hair.</p>
+<h3>A jacket shows through my vest</h3>
+<p>Put that jacket on in the program, check that <b>Sit over the top</b> is on for the vest, and export again.</p>
+<h3>Players get a warning about large files</h3>
+<p>Export with half-size textures, or choose a smaller size in the Mods tab.</p>
+<h3>Still stuck?</h3>
+<p>Ask in <a href="https://github.com/TeamTonex/TeamTonex-AIO/discussions">Discussions</a>, or use <b>Settings &gt; Help &gt; Report a bug</b> in the program.</p>
+      </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>TeamTonex AIO by <a href="https://github.com/TeamTonex">TeamTonex</a>. Free to use, not open source.</span>
+    <span><a href="guide.html">Guide</a> &nbsp;·&nbsp; <a href="https://github.com/TeamTonex/TeamTonex-AIO/blob/main/CHANGELOG.md">Changelog</a> &nbsp;·&nbsp; <a href="https://github.com/TeamTonex/TeamTonex-AIO/issues/new/choose">Report a bug</a></span>
+    <span>Not affiliated with Rockstar Games, Take-Two Interactive or Cfx.re.</span>
+  </div>
+</footer>
+</body>
+</html>
