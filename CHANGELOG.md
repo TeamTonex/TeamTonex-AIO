@@ -1,5 +1,48 @@
 # Changelog
 
+## 1.7.0
+
+Ready vests, bags and masks you can change, ready sets for services, gangs and mafia, and your own lettering and logo on them. Bags and Vests are now part of the Clothing tab.
+
+### One Clothing tab
+
+- Bags and Vests moved into Clothing, next to tops, pants, shoes, masks and accessories. A bag, a vest and a mask can be made together, seen together on the body and exported as one resource.
+- Designs you saved in the old Bags and Vests tabs are still in My designs and open in Clothing.
+
+### Ready types
+
+- 21 new models of our own, each for the male and the female freemode body.
+- Vests: police patrol, plate carrier, heavy tactical, paramedic, security, press and biker.
+- Bags: school backpack, military rucksack, hiking pack, sports bag, sling bag and waist bag.
+- Masks: balaclava, three-hole balaclava, bandana over the face, bandana round the neck, tube scarf, tube scarf with a skull, half mask and medical mask.
+- Pick one under Create, change its colours, and switch parts such as pouches or the radio on and off. After that it is a piece like any other: paint it, resize it, sculpt it or cut it.
+
+### Lettering and logos
+
+- Write POLICE, SHERIFF, EMS, a name or anything else on the places made for it: chest, name tag and back. Pick the font and the colour.
+- Put your own logo on any of those places. It is sized to fit, and stays a layer you can move and change.
+
+### Ready sets
+
+- One click dresses the body. Services: police patrol, police tactical unit, sheriff, ambulance crew, security guard, press and soldier. Gangs: street crews in seven colours and a biker club. Mafia: enforcer, cartel gunman, heist crew and back-room doctor.
+- Save what you made as a set of your own, under Mine, and wear it again in any design.
+
+### Worn together
+
+- A vest goes on over the top worn with it, so a jacket or a hoodie no longer shows through. A bag goes on over the vest. Both can be turned off.
+- Hair can be hidden under a mask: it is put away while the mask is on and comes back when it is taken off. This is on for balaclavas and off for the rest, and you can change it. The export adds a small script for it.
+
+### Export
+
+- The check after an export now also makes sure that the resource only adds its own pieces and doesn't replace or repeat clothing that is already in the game.
+- A resource can't be given the name of one of the game's own clothing collections.
+
+### Fixed
+
+- A picture saved with a see-through background still had the floor and the shadow in it.
+
+The ready types are new in this version. If something looks wrong in game, tell us from Settings > Help.
+
 ## 1.6.0
 
 A new tab: Interiors. Draw the rooms, furnish them with the game's own props, and export a walk-in interior (MLO) or a shell for your housing script.
