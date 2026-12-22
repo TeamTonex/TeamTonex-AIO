@@ -21,9 +21,7 @@ body:
     attributes:
       label: Where in the program
       options:
-        - Bags
-        - Clothing
-        - Vests
+        - Clothing (also vests, bags and masks)
         - Sign
         - Vehicles
         - Interiors
